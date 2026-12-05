@@ -3,6 +3,10 @@
 # 🤱 SiapBunda
 ### *Aplikasi Edukasi Persiapan Menjadi Orang Tua*
 
+<img src="https://media1.tenor.com/m/VFLCxoowMI0AAAAd/bersiaplah-jomok.gif" width="150" alt="Stiker SiapBunda" />
+
+<br />
+
 [![Mata Kuliah](https://img.shields.io/badge/CIE516-Perancangan%20Aplikasi%20Mobile-0F4C5C?style=for-the-badge)](https://github.com/Sheehan555/SiapBunda)
 [![Kelompok](https://img.shields.io/badge/Kelompok-12%20%E2%80%94%20SiapBunda-1B7A8C?style=for-the-badge)](https://github.com/Sheehan555/SiapBunda)
 [![Flutter](https://img.shields.io/badge/Flutter-Cross--Platform-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
