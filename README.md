@@ -3,7 +3,7 @@
 # 🤱 SiapBunda
 ### *Aplikasi Edukasi Persiapan Menjadi Orang Tua*
 
-<img src="https://media1.tenor.com/m/VFLCxoowMI0AAAAd/bersiaplah-jomok.gif" width="150" alt="Stiker SiapBunda" />
+<img src="https://tenor.com/view/bersiaplah-jomok-gif-6076133005253947533" width="150" alt="Stiker SiapBunda" />
 
 <br />
 
