@@ -4,7 +4,11 @@
 ### *Aplikasi Edukasi Persiapan Menjadi Orang Tua*
 
 
-<img width="374" height="374" alt="Pi7_GIF_CMP (2)" src="https://github.com/user-attachments/assets/aae3567a-8528-48ac-9e2c-1d7a4a125bdc" />
+
+
+https://github.com/user-attachments/assets/7857d5a5-db8a-4a7e-bb0a-4593bfef202b
+
+
 
 <br />
 
