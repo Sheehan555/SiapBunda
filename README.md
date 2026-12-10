@@ -63,6 +63,10 @@ Calon orang tua sering kesulitan menemukan informasi persiapan keluarga yang ter
 
 ---
 
+<img src="Abi.jpg" alt="Foto Abi" width="300">
+
+
+
 ## 👥 Tim Kami — Kelompok 12
 
 **CIE516 — Perancangan Aplikasi Mobile (Semester Ganjil 2026/2027)**
